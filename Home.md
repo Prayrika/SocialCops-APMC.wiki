@@ -2,7 +2,7 @@ Welcome to the SocialCops-APMC wiki!
 # Methodology and Analysis:
   - The dataset consists of arrival(in quintal), date, minimum, maximum and modal prices, etc. for various commodities in various APMCs of Maharashtra. The seasonality detection is done on modal prices of commodity in a particular APMC. 
 ## Need for Scaling the Data : 
-Since the dataset has large fluctuations of values for prices(on an annual basis) ranging from as low as 10 to as high as 10165 for modal prices in 2016, the data needs to be normalised between 0 and 1 before being passed on for filtering the outliers. 
+Since the dataset has large fluctuations of values for prices(on an annual basis) (for instance, ranging from as low as 10 to as high as 10165 for modal prices in 2016), the data needs to be normalised between 0 and 1 before being passed on for filtering the outliers. 
 ## Filtering Outliers:
    - We filter outliers on an annual basis so that annual trends won't lead to the loss of useful data.On obtaining the scatter matrix of the prices, we notice that (i)outliers are located far from the normal data points in regions of low density, as a separate 'outlier cluster' and (ii) the prices are linearly correlated. Therefore, we apply OneClassSVM for outlier detection with degree one owing to the linear correlation among variables. For instance, the scatter_matrix for 2014 data looks like:
    - ![](https://github.com/Prayrika/SocialCops-APMC/blob/master/Scatter_Matrix(Prices-2014).png)
