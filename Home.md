@@ -11,7 +11,17 @@ Since the dataset has large fluctuations of values for prices(on an annual basis
    - The percentage of outliers detected for 2014, 2015 and 2016 are 4.986%, 4.981% and 5.001 % respectively.
 
 ## Detecting Seasonality:
-   - We can detect the seasonality type of each cluster of APMC and Commodity by first inspecting its raw data and then, obtaining its seasonal decomposition plots to derive insights about the trends in price over time. We will proceed our further analysis with example of the (Ahmednagar, Bajri) cluster and notice the seasonality in the modal price of Bajri crop in the Ahmednagar APMC. 
+   - We can detect the seasonality type of each cluster of APMC and Commodity by first inspecting its raw data and then, obtaining its seasonal decomposition plots to derive insights about the trends in price over time. We will proceed our further analysis with example of the (Ahmednagar, Bajri) cluster and notice the seasonality in the modal price of Bajri crop in the Ahmednagar APMC. Since the data has high correlation, evaluation of modal price gives a good overall idea of the other variables too. The correlation values,for instance, in our case are: 
+
+### Correlation Among Prices
+ 
+
+                 modal_price  max_price  min_price
+- modal_price      1.000000   0.921532   0.934918
+- max_price        0.921532   1.000000   0.733422
+- min_price        0.934918   0.733422   1.000000
+
+
   - On plotting the data of modal prices of Bajri for Ahmednagar, we obtain the following graph:
   - ![](https://github.com/Prayrika/SocialCops-APMC/blob/master/Images/ModalPrice(Ahmednagar%2C_Bajri).png)
    This graph reveals a periodic pattern of rise and fall with a rising trend along the time axis indicating a multiplicative seasonality. To derive more insight we obtain an autocorrelation plot of modal price of Bajri and notice a peak approximately after every 3 months. 
