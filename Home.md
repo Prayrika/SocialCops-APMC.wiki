@@ -15,12 +15,11 @@ Since the dataset has large fluctuations of values for prices(on an annual basis
 
 ### Correlation Among Prices
  
-
-                 modal_price  max_price  min_price
-- modal_price      1.000000   0.921532   0.934918
-- max_price        0.921532   1.000000   0.733422
-- min_price        0.934918   0.733422   1.000000
-
+|              | modal_price | max_price | min_price|
+|     :---:   |     :---: |  :---:      |   :---:  |
+| modal_ price |1.000000  | 0.921532    | .934918  |
+| max_price   |  0.921532 | 1.000000    |0.733422  |
+|min_price    |  0.934918 |  0.733422   |1.000000  |      
 
   - On plotting the data of modal prices of Bajri for Ahmednagar, we obtain the following graph:
   - ![](https://github.com/Prayrika/SocialCops-APMC/blob/master/Images/ModalPrice(Ahmednagar%2C_Bajri).png)
